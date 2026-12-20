@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: STRINGS\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2016-09-18 00:54+0000\n"
-"PO-Revision-Date: 2025-12-26 11:13+0000\n"
+"PO-Revision-Date: 2026-12-20 11:42+0000\n"
 "Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-video/plugin-video-tubed/es_es/>\n"
 "Language: es_es\n"
@@ -11,27 +11,27 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "Watch your favorite YouTube content on Kodi"
-msgstr "Mira tu contenido favorito de YouTube en Kodi"
+msgstr "Contenido favorito de YouTube en Kodi"
 
 msgctxt "Addon Description"
 msgid "Browse your favorite content from YouTube; create, delete, and rename playlists; subscribe or unsubscribe from your favorite channels; and rate your favorite videos."
-msgstr "Navega por tu contenido favorito de YouTube; crea, elimina y cambia el nombre de las listas de reproducción; suscríbete o anula la suscripción a tus canales favoritos; y califica tus vídeos preferidos."
+msgstr "Permite navegar por el contenido favorito de YouTube; crear, eliminar y cambiar el nombre de listas de reproducción; suscribirse o anular la suscripción a canales favoritos; y valorar los vídeos preferidos."
 
 msgctxt "Addon Disclaimer"
 msgid "Tubed's use of information received from Google APIs will adhere to the Google API Services User Data Policy, including the Limited Use requirements. For more information on how your data is handled see Tubed's Privacy Policy at https://panicked.xyz/tubed-privacy/"
-msgstr "El uso que Tubed haga de la información recibida de las API de Google se ajustará a la Política de datos de usuario de los servicios API de Google, incluidos los requisitos de uso limitado. Para obtener más información sobre el tratamiento de sus datos, consulte la Política de privacidad de Tubed en https://panicked.xyz/tubed-privacy/"
+msgstr "El uso que Tubed haga de la información recibida de las API de Google se ajustará a la Política de datos de usuario de los servicios API de Google, incluidos los requisitos de uso limitado. Para obtener más información sobre el tratamiento de los datos, consultar la Política de privacidad de Tubed en https://panicked.xyz/tubed-privacy/"
 
 msgctxt "#30000"
 msgid "Most Popular"
-msgstr "Más popular"
+msgstr "Más Popular"
 
 msgctxt "#30001"
 msgid "Next Page"
-msgstr "Página siguiente"
+msgstr "Página Siguiente"
 
 msgctxt "#30002"
 msgid "Recommendations"
@@ -47,11 +47,11 @@ msgstr "Mi Canal"
 
 msgctxt "#30005"
 msgid "Liked Videos"
-msgstr "Vídeos que me han gustado"
+msgstr "Vídeos que Me Han Gustado"
 
 msgctxt "#30006"
 msgid "Disliked Videos"
-msgstr "Vídeos que no me han gustado"
+msgstr "Vídeos que No Me Han Gustado"
 
 msgctxt "#30007"
 msgid "Playlists"
@@ -71,27 +71,27 @@ msgstr "En directo"
 
 msgctxt "#30011"
 msgid "Sign in with Google"
-msgstr "Iniciar sesión con Google"
+msgstr "Iniciar Sesión con Google"
 
 msgctxt "#30012"
 msgid "Sign Out"
-msgstr "Cerrar sesión"
+msgstr "Cerrar Sesión"
 
 msgctxt "#30013"
 msgid "Manage Users"
-msgstr "Gestionar usuarios"
+msgstr "Gestionar Usuarios"
 
 msgctxt "#30014"
 msgid "New Search"
-msgstr "Nueva búsqueda"
+msgstr "Nueva Búsqueda"
 
 msgctxt "#30015"
 msgid "Enter your search term"
-msgstr "Introduzca el término de búsqueda"
+msgstr "Introducir el término de búsqueda"
 
 msgctxt "#30016"
 msgid "Go to %s and enter the following code:"
-msgstr "Vaya a %s e introduzca el siguiente código:"
+msgstr "Ir a %s e introducir el siguiente código:"
 
 msgctxt "#30017"
 msgid "New user..."
@@ -107,15 +107,15 @@ msgstr "Eliminar usuario..."
 
 msgctxt "#30020"
 msgid "New Username"
-msgstr "Nuevo nombre de usuario"
+msgstr "Nuevo Nombre de Usuario"
 
 msgctxt "#30021"
 msgid "Remove User"
-msgstr "Eliminar usuario"
+msgstr "Eliminar Usuario"
 
 msgctxt "#30022"
 msgid "Removing %s, are you sure?"
-msgstr "Eliminando %s, ¿estás seguro?"
+msgstr "Eliminando %s, ¿seguro?"
 
 msgctxt "#30023"
 msgid "Uploads"
@@ -123,7 +123,7 @@ msgstr "Subidas"
 
 msgctxt "#30024"
 msgid "You are about to sign out, are you sure?"
-msgstr "Está a punto de cerrar la sesión, ¿está seguro?"
+msgstr "Se va a cerrar la sesión, ¿seguro?"
 
 msgctxt "#30025"
 msgid "Categories"
@@ -147,7 +147,7 @@ msgstr "Calidad"
 
 msgctxt "#30030"
 msgid "Choose the maximum playback quality for videos and live content"
-msgstr "Elige la máxima calidad de reproducción para vídeos y contenidos en directo"
+msgstr "Elegir la máxima calidad de reproducción para vídeos y contenidos en directo"
 
 msgctxt "#30031"
 msgid "Limit to 30 fps"
@@ -211,7 +211,7 @@ msgstr "Reproducción"
 
 msgctxt "#30046"
 msgid "Watch Later"
-msgstr "Ver más tarde"
+msgstr "Ver Más Tarde"
 
 msgctxt "#30047"
 msgid "Regional"
@@ -223,7 +223,7 @@ msgstr "Idioma"
 
 msgctxt "#30049"
 msgid "Your preferred YouTube UI language"
-msgstr "Tu idioma preferido para la interfaz de usuario de YouTube"
+msgstr "Idioma preferido para la interfaz de usuario de YouTube"
 
 msgctxt "#30050"
 msgid "Region"
@@ -231,7 +231,7 @@ msgstr "Región"
 
 msgctxt "#30051"
 msgid "Your preferred content region"
-msgstr "Su región de contenidos preferida"
+msgstr "Región de contenidos preferida"
 
 msgctxt "#30052"
 msgid "Configure regional preferences"
@@ -239,7 +239,7 @@ msgstr "Configurar preferencias regionales"
 
 msgctxt "#30053"
 msgid "Configure your preferred language and region"
-msgstr "Configura tu idioma y región preferidos"
+msgstr "Configurar el idioma y la región preferidos"
 
 msgctxt "#30054"
 msgid "Configure subtitles"
@@ -247,7 +247,7 @@ msgstr "Configurar subtítulos"
 
 msgctxt "#30055"
 msgid "Configure your preferred subtitle language"
-msgstr "Configura tu idioma preferido para los subtítulos"
+msgstr "Configurar el idioma preferido para los subtítulos"
 
 msgctxt "#30056"
 msgid "Subtitle language"
@@ -255,7 +255,7 @@ msgstr "Idioma para subtítulos"
 
 msgctxt "#30057"
 msgid "Your preferred subtitle language"
-msgstr "Su idioma preferido para los subtítulos"
+msgstr "Idioma preferido para los subtítulos"
 
 msgctxt "#30058"
 msgid "Subtitles"
@@ -371,7 +371,7 @@ msgstr "Eliminar lista de reproducción"
 
 msgctxt "#30086"
 msgid "Enter your playlist title"
-msgstr "Introduzca el título de su lista de reproducción"
+msgstr "Introducir el título de la lista de reproducción"
 
 msgctxt "#30087"
 msgid "Added %s to %s"
@@ -407,11 +407,11 @@ msgstr "%s renombrado a %s"
 
 msgctxt "#30095"
 msgid "You are about to delete %s, are you sure?"
-msgstr "Estás a punto de eliminar %s, ¿estás seguro?"
+msgstr "Se va a eliminar %s, ¿seguro?"
 
 msgctxt "#30096"
 msgid "You are about to delete a playlist, are you sure?"
-msgstr "Estás a punto de eliminar una lista de reproducción, ¿estás seguro?"
+msgstr "Se va a eliminar una lista de reproducción, ¿seguro?"
 
 msgctxt "#30097"
 msgid "Upcoming"
@@ -479,7 +479,7 @@ msgstr "Se eliminó la caché de funciones"
 
 msgctxt "#30113"
 msgid "Time to Live"
-msgstr "Tiempo para el directo"
+msgstr "Tiempo para el Directo"
 
 msgctxt "#30114"
 msgid "Maintenance"
@@ -531,7 +531,7 @@ msgstr "Depurar"
 
 msgctxt "#30126"
 msgid "Component Logging"
-msgstr "Registro de componentes"
+msgstr "Registro de Componentes"
 
 msgctxt "#30127"
 msgid "API requests"
@@ -615,15 +615,15 @@ msgstr "Título"
 
 msgctxt "#30147"
 msgid "Video Count"
-msgstr "Número de vídeos"
+msgstr "Número de Vídeos"
 
 msgctxt "#30148"
 msgid "View Count"
-msgstr "Número de vistas"
+msgstr "Número de Vistas"
 
 msgctxt "#30149"
 msgid "Post Play"
-msgstr "Después de reproducir"
+msgstr "Después de Reproducir"
 
 msgctxt "#30150"
 msgid "Post play minimum watch percentage"
@@ -659,7 +659,7 @@ msgstr "Establecer como 'Historial'"
 
 msgctxt "#30158"
 msgid "Set as Watch Later"
-msgstr "Establecer como 'Ver más tarde'"
+msgstr "Establecer como 'Ver Más Tarde'"
 
 msgctxt "#30159"
 msgid "Remove as History"
@@ -667,7 +667,7 @@ msgstr "Borrar como 'Historial'"
 
 msgctxt "#30160"
 msgid "Remove as Watch Later"
-msgstr "Borrar como 'Ver más tarde'"
+msgstr "Borrar como 'Ver Más Tarde'"
 
 msgctxt "#30161"
 msgid "History"
@@ -675,43 +675,43 @@ msgstr "Historial"
 
 msgctxt "#30162"
 msgid "Watch later playlist configured"
-msgstr "Lista de reproducción 'Ver más tarde' configurada"
+msgstr "Lista de reproducción 'ver más tarde' configurada"
 
 msgctxt "#30163"
 msgid "History playlist configured"
-msgstr "Lista de reproducción Historial configurada"
+msgstr "Lista de reproducción historial configurada"
 
 msgctxt "#30164"
 msgid "%s was configured as your watch later playlist"
-msgstr "%s se ha configurado como tu lista de reproducción 'Ver más tarde'"
+msgstr "%s se ha configurado como lista de reproducción 'ver más tarde'"
 
 msgctxt "#30165"
 msgid "%s was configured as your history playlist"
-msgstr "%s se configuró como tu lista de reproducción Historial"
+msgstr "%s se configuró como lista de reproducción historial"
 
 msgctxt "#30166"
 msgid "Watch later playlist is no longer configured"
-msgstr "La lista de reproducción 'Ver más tarde' ya no está configurada"
+msgstr "La lista de reproducción 'ver más tarde' ya no está configurada"
 
 msgctxt "#30167"
 msgid "History playlist is no longer configured"
-msgstr "La lista de reproducción Historial ya no está configurada"
+msgstr "La lista de reproducción historial ya no está configurada"
 
 msgctxt "#30168"
 msgid "%s is no longer configured as your watch later playlist"
-msgstr "%s ya no está configurada como tu lista de reproducción 'Ver más tarde'"
+msgstr "%s ya no está configurada como lista de reproducción 'ver más tarde'"
 
 msgctxt "#30169"
 msgid "%s is no longer configured as your history playlist"
-msgstr "%s ya no está configurada como tu lista de reproducción Historial"
+msgstr "%s ya no está configurada como lista de reproducción historial"
 
 msgctxt "#30170"
 msgid "Add to watch later"
-msgstr "Añadir a 'Ver más tarde'"
+msgstr "Añadir a 'ver más tarde'"
 
 msgctxt "#30171"
 msgid "Favorite Channels"
-msgstr "Canales favoritos"
+msgstr "Canales Favoritos"
 
 msgctxt "#30172"
 msgid "Add to favorite channels"
@@ -743,7 +743,7 @@ msgstr "Importación completada correctamente"
 
 msgctxt "#30179"
 msgid "You are about to clear your favorite channels, are you sure?"
-msgstr "Estás a punto de limpiar tus canales favoritos, ¿estás seguro?"
+msgstr "Se van a limpiar los canales favoritos, ¿seguro?"
 
 msgctxt "#30180"
 msgid "Favorite channels cleared"
@@ -775,11 +775,11 @@ msgstr "La caché de funciones a corto plazo se borrará al utilizar Actualizar 
 
 msgctxt "#30187"
 msgid "Choose watch later playlist"
-msgstr "Elegir lista de reproducción 'Ver más tarde'"
+msgstr "Elegir lista de reproducción 'ver más tarde'"
 
 msgctxt "#30188"
 msgid "Added %s to the new watch later playlist %s"
-msgstr "Añadido %s a la nueva lista de reproducción 'Ver más tarde' %s"
+msgstr "Añadido %s a la nueva lista de reproducción 'ver más tarde' %s"
 
 msgctxt "#30189"
 msgid "Search history items"
@@ -807,11 +807,11 @@ msgstr "Reproducir desde %s"
 
 msgctxt "#30195"
 msgid "Most Popular Regionally"
-msgstr "Más populares por regiones"
+msgstr "Más Populares por Regiones"
 
 msgctxt "#30196"
 msgid "Main Menu"
-msgstr "Menú principal"
+msgstr "Menú Principal"
 
 msgctxt "#30197"
 msgid "Show/Hide this item on the main menu"
@@ -931,7 +931,7 @@ msgstr "Abrir los ajustes API de Tubed para configurar el módulo API"
 
 msgctxt "#30226"
 msgid "Favorite Playlists"
-msgstr "Listas de reproducción favoritas"
+msgstr "Listas de Reproducción Favoritas"
 
 msgctxt "#30227"
 msgid "Add to favorite playlists"
@@ -951,7 +951,7 @@ msgstr "Borrado de listas de reproducción favoritas"
 
 msgctxt "#30231"
 msgid "You are about to clear your favorite playlists, are you sure?"
-msgstr "Estás a punto de limpiar tus listas de reproducción favoritas, ¿estás seguro?"
+msgstr "Se van a limpiar las listas de reproducción favoritas, ¿seguro?"
 
 msgctxt "#30232"
 msgid "Favorite playlists cleared"
@@ -987,7 +987,7 @@ msgstr "Hacer una copia de seguridad"
 
 msgctxt "#30240"
 msgid "Backup your Tubed settings, users, search history, favorite channels and favorite playlists"
-msgstr "Haz una copia de seguridad de tu ajustes de Tubed, usuarios, historial de búsqueda, canales favoritos y listas de reproducción favoritas"
+msgstr "Hacer una copia de seguridad de los ajustes de Tubed, usuarios, historial de búsqueda, canales favoritos y listas de reproducción favoritas"
 
 msgctxt "#30241"
 msgid "Restore a backup"
@@ -995,15 +995,15 @@ msgstr "Restaurar una copia de seguridad"
 
 msgctxt "#30242"
 msgid "Restore your Tubed settings, users, search history, favorite channels and favorite playlists from a previous backup"
-msgstr "Restaura tus ajustes de Tubed, usuarios, historial de búsqueda, canales favoritos y listas de reproducción favoritas desde una copia de seguridad anterior"
+msgstr "Restaurar los ajustes de Tubed, usuarios, historial de búsqueda, canales favoritos y listas de reproducción favoritas desde una copia de seguridad anterior"
 
 msgctxt "#30243"
 msgid "Choose a location to create backup"
-msgstr "Elige una ubicación para crear la copia de seguridad"
+msgstr "Elegir una ubicación para crear la copia de seguridad"
 
 msgctxt "#30244"
 msgid "Choose a backup to restore"
-msgstr "Elige una copia de seguridad para restaurar"
+msgstr "Elegir una copia de seguridad para restaurar"
 
 msgctxt "#30245"
 msgid "Failed to create backup at %s"
@@ -1023,7 +1023,7 @@ msgstr "Copia de seguridad restaurada correctamente de %s"
 
 msgctxt "#30249"
 msgid "Client ID: %s"
-msgstr "ID de cliente: %s"
+msgstr "ID de Cliente: %s"
 
 msgctxt "#30250"
 msgid "Further use of Tubed will be subject to this privacy policy"
@@ -1039,7 +1039,7 @@ msgstr "Rechazar"
 
 msgctxt "#30253"
 msgid "Privacy Policy"
-msgstr "Política de privacidad"
+msgstr "Política de Privacidad"
 
 msgctxt "#30254"
 msgid "Sign In"
@@ -1047,7 +1047,7 @@ msgstr "Iniciar sesión"
 
 msgctxt "#30255"
 msgid "InputStream Adaptive is required and appears to be disabled. Would you like to enable InputStream Adaptive now?"
-msgstr "InputStream Adaptive es necesario y parece estar desactivado. ¿Desea activar InputStream Adaptive ahora?"
+msgstr "InputStream Adaptive es necesario y parece estar desactivado. ¿Activar InputStream Adaptive ahora?"
 
 msgctxt "#30256"
 msgid "Settings"
